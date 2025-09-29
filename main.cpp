@@ -42,9 +42,6 @@ int main() {
         memory[i] = 0;
     }
 
-    printf("Process Id   Starting Memory Address   Size of Process MB   Unused Space MB\n");
-    printf("--------------------------------------------------------------------------\n");
-
     userMemoryAllocation();
 
     return 0;
